@@ -1,0 +1,43 @@
+body {
+    background-color: #ffb3c1;
+}
+
+ul {
+    background-color: cornflowerblue;
+    font-size: 25px;
+    color: azure;
+}
+
+h4 {
+    font-size: 30px;
+}
+
+h1 {
+    font-size: 60px;
+    border-style: inset;
+    border-color: antiquewhite;
+    border-width: 10px;
+}
+
+li {
+    color: #ffb3c1;
+}
+
+.carrofd{
+    color: blueviolet;
+}
+
+#zoio{
+    background-color: #f0002c;
+}
+
+.planetas h1{
+    font-size: 50px;
+    color: #1d1214;
+}
+
+.planetas ul li{
+    color: navy;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
